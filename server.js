@@ -1,9 +1,9 @@
-const 【entity-express¦canonical_name=express】 = require('【entity-express¦canonical_name=express】');
+const express = require('express');
 const cors = require('cors');
 require('dotenv').config();
-const app = 【entity-express¦canonical_name=express】();
+const app = express();
 app.use(cors());
-app.use(【entity-express¦canonical_name=express】.json());
+app.use(express.json());
 const PORT = process.env.PORT || 3000;
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 const MODEL = 'gemini-2.0-flash';
@@ -26,4 +26,3 @@ app.post('/api/chat', async (req, res) => {
   }
 });
 app.listen(PORT, () => console.log('Running on ' + PORT));
-
