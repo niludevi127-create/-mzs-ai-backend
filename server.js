@@ -1,4 +1,4 @@
-const express = require('express');
+ const express = require('express');
 const cors = require('cors');
 require('dotenv').config();
 const app = express();
@@ -6,7 +6,7 @@ app.use(cors());
 app.use(express.json());
 const PORT = process.env.PORT || 3000;
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const MODEL = 'gemini-2.0-flash';
+const MODEL = 'gemini-3.8-flash';
 app.get('/', (req, res) => res.send('MZS AI Gemini Backend Running'));
 app.post('/api/chat', async (req, res) => {
   try {
