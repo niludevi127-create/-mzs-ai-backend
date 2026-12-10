@@ -8,9 +8,8 @@ app.use(cors());
 app.use(express.json({ limit: '1mb' }));
 
 const PORT = process.env.PORT || 3000;
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const MODEL = process.env.GEMINI_MODEL || 'gemini-1.5-flash';
-
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-2.0-flash';
 app.get('/', (req, res) => res.send('MZS AI Gemini Backend Running ✅'));
 
 app.post('/api/chat', async (req, res) => {
